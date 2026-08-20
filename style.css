@@ -1,0 +1,52 @@
+div{
+  background-color: blue;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  position: relative;
+  top: 50px;
+  left: 80px;
+  animation-name: cambiocolor;
+  animation-duration: 6s;
+  animation-iteration-count: infinite;
+}
+
+div.circulodos{
+  border-radius: 0%;
+  width: 20px;
+  background-color: green;
+  animation-name: cambiocolordos;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+  
+}
+
+@keyframes cambiocolor{
+  0%{
+    background-color: blue;
+    top: 50px;
+    left: 80px;
+  }
+  50%{
+    background-color: pink;
+    top: 100px;
+    left: 80px;
+  }
+  100%{
+    background-color: #850717;
+    top: 50px;
+    left: 200px;
+  }
+}
+
+@keyframes cambiocolordos{
+  0%{
+    background-color: green;
+    top: 0px;
+    left: 80px;
+  }
+  50%{
+    background-color: yellow;
+    top: 120px;
+    left: 380px;
+  }
